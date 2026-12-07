@@ -21,41 +21,6 @@
       "logo_url": "logos/amar-security.svg"
     },
     {
-      "name": "berry-life-models",
-      "visibility": "Public",
-      "category": "Games",
-      "logo": true,
-      "summary": "Model resources for the Berry Life match-three game.",
-      "source": "https://github.com/xjitroy/berry-life-models",
-      "assets": [],
-      "featured": false,
-      "title": "Berry Life Models",
-      "resource": true
-    },
-    {
-      "name": "berry-life-story-audio",
-      "visibility": "Public",
-      "category": "Games",
-      "logo": true,
-      "summary": "Story and voice assets for the Berry Life game.",
-      "source": "https://github.com/xjitroy/berry-life-story-audio",
-      "assets": [],
-      "featured": false,
-      "title": "Berry Life Story Audio",
-      "resource": true
-    },
-    {
-      "name": "cosmetics-video-compressed",
-      "visibility": "Public",
-      "category": "Media",
-      "logo": true,
-      "summary": "Compressed video resources for digital experiences.",
-      "source": "https://github.com/xjitroy/cosmetics-video-compressed",
-      "assets": [],
-      "featured": false,
-      "title": "Cosmetics Video"
-    },
-    {
       "name": "Cute-Chat-E2EE-P2P-Encrypted",
       "visibility": "Public",
       "category": "Apps",
@@ -90,29 +55,8 @@
         }
       ],
       "featured": false,
-      "title": "Drama Plus"
-    },
-    {
-      "name": "html-media-assets",
-      "visibility": "Public",
-      "category": "Media",
-      "logo": true,
-      "summary": "Media resources for web projects.",
-      "source": "https://github.com/xjitroy/html-media-assets",
-      "assets": [],
-      "featured": false,
-      "title": "HTML Media Assets"
-    },
-    {
-      "name": "image-assets-public",
-      "visibility": "Public",
-      "category": "Media",
-      "logo": true,
-      "summary": "Public image resources for digital projects.",
-      "source": "https://github.com/xjitroy/image-assets-public",
-      "assets": [],
-      "featured": false,
-      "title": "Image Assets"
+      "title": "Drama Plus",
+      "logo_url": "logos/drama-plus.svg"
     },
     {
       "name": "metadata-remover-replace-iPhone-metal-data",
@@ -132,7 +76,8 @@
         }
       ],
       "featured": false,
-      "title": "Metadata Remover"
+      "title": "Metadata Remover",
+      "logo_url": "logos/metadata-remover.svg"
     },
     {
       "name": "OpenPhoneUse",
