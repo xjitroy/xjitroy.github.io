@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xjitroy.github.io/sitemap.xml
