@@ -27,6 +27,8 @@ def main():
     else:
         result=subprocess.run(['git','diff','--name-only',before,'HEAD'],cwd=ROOT,capture_output=True,text=True,check=True)
         paths=result.stdout.splitlines()
+        if '.github/workflows/indexnow.yml' in paths or 'scripts/indexnow.py' in paths:
+            paths=['index.html','about/index.html','bn/about/index.html','hi/about/index.html']+[str(p.relative_to(ROOT)) for p in (ROOT/'projects').glob('*/index.html')]
     paths=sorted({p for p in paths if public_page(p)})
     if not paths:print('No public HTML changes');return
     # Only URLs present in the public sitemap or removed previously published pages.
