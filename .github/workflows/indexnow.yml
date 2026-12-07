@@ -1,0 +1,35 @@
+name: Notify search engines (IndexNow)
+on:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - 'about/**'
+      - 'bn/about/**'
+      - 'hi/about/**'
+      - 'projects/**'
+      - 'sitemap.xml'
+      - '.github/workflows/indexnow.yml'
+      - 'scripts/indexnow.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: portfolio-indexnow
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: github.repository == 'xjitroy/xjitroy.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate Python syntax
+        run: python -m py_compile scripts/indexnow.py
+      - name: Notify only deployed public URLs
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: python scripts/indexnow.py
