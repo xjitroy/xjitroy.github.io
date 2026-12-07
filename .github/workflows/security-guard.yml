@@ -1,0 +1,21 @@
+name: Public portfolio security guard
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: public-portfolio-security
+  cancel-in-progress: true
+jobs:
+  audit:
+    if: github.repository == 'xjitroy/xjitroy.github.io' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python scripts/security_guard.py
