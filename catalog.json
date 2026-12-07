@@ -47,7 +47,14 @@
       "logo": true,
       "summary": "",
       "source": "https://github.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted",
-      "assets": [],
+      "assets": [
+        {
+          "name": "Cute-Chat-0.4.17-normal.apk",
+          "url": "https://github.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted/releases/download/cute-chat-0.4.17/Cute-Chat-0.4.17-normal.apk",
+          "size": 79652368,
+          "version": "cute-chat-0.4.17"
+        }
+      ],
       "featured": false
     },
     {
@@ -57,7 +64,14 @@
       "logo": true,
       "summary": "",
       "source": "https://github.com/xjitroy/Drama-Plus-Public",
-      "assets": [],
+      "assets": [
+        {
+          "name": "DRAMA-plus-v0.6.20.apk",
+          "url": "https://github.com/xjitroy/Drama-Plus-Public/releases/download/v0.6.20/DRAMA-plus-v0.6.20.apk",
+          "size": 40758821,
+          "version": "v0.6.20"
+        }
+      ],
       "featured": false
     },
     {
@@ -117,7 +131,14 @@
       "logo": true,
       "summary": "",
       "source": "https://github.com/xjitroy/TXT-PAD",
-      "assets": [],
+      "assets": [
+        {
+          "name": "TXT.apk",
+          "url": "https://github.com/xjitroy/TXT-PAD/releases/download/v1.1.0/TXT.apk",
+          "size": 1962552,
+          "version": "v1.1.0"
+        }
+      ],
       "featured": false
     }
   ]
