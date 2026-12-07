@@ -5,7 +5,7 @@
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "Android security and device management tools.",
+      "summary": "Android app control, security and device diagnostics.",
       "source": "https://github.com/xjitroy/Amar-Security-JR-Security",
       "assets": [
         {
@@ -18,14 +18,47 @@
       ],
       "featured": false,
       "title": "Amar Security",
-      "logo_url": "logos/amar-security.svg"
+      "logo_url": "logos/amar-security.svg",
+      "status": "Device-test build",
+      "highlights": [
+        "App inventory",
+        "Background control",
+        "Security diagnostics"
+      ],
+      "features": [
+        [
+          "App inventory",
+          "Browse installed apps, search and inspect package information."
+        ],
+        [
+          "Background app control",
+          "Scoped Shizuku-based controls with confirmation and undo; device qualification is ongoing."
+        ],
+        [
+          "Power and usage insights",
+          "Android-reported foreground use and battery-related information."
+        ],
+        [
+          "Local firewall",
+          "Limited single-app local VPN blocking with user consent; not a general-purpose forwarding VPN."
+        ],
+        [
+          "App snapshots",
+          "Capture, compare and export app snapshots and selected package details."
+        ],
+        [
+          "Capability diagnostics",
+          "Check device permissions and supported management services."
+        ]
+      ],
+      "note": "Development scope, not a fully certified security product. Device validation and advanced controls remain incomplete."
     },
     {
       "name": "Cute-Chat-E2EE-P2P-Encrypted",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "A messaging app designed for end-to-end encrypted conversations.",
+      "summary": "Private messaging, calls and direct file sharing.",
       "source": "https://github.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted",
       "assets": [
         {
@@ -37,14 +70,51 @@
       ],
       "featured": false,
       "title": "Cute Chat",
-      "logo_url": "https://raw.githubusercontent.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted/main/native-android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
+      "logo_url": "https://raw.githubusercontent.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted/main/native-android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+      "status": "Public development release",
+      "highlights": [
+        "Encrypted chat",
+        "Audio & video calls",
+        "Private vault"
+      ],
+      "features": [
+        [
+          "End-to-end encrypted chat",
+          "Signal cryptography protects chat content."
+        ],
+        [
+          "Audio and video calls",
+          "Direct encrypted WebRTC media transport; restrictive networks may prevent connections."
+        ],
+        [
+          "Original-byte file sharing",
+          "Authenticated large-file transfer over supported local Wi-Fi or hotspot paths."
+        ],
+        [
+          "Private history vault",
+          "Encrypted app-private message history and media storage."
+        ],
+        [
+          "Nearby sharing",
+          "Automatic Bluetooth and Wi-Fi preparation on supported devices, with Android consent."
+        ],
+        [
+          "In-app updates",
+          "Checks for newer compatible releases and verifies package identity before installation."
+        ],
+        [
+          "Privacy boundaries",
+          "Connection, authentication and notification metadata can be processed by services. Exported downloads are readable outside the vault."
+        ]
+      ],
+      "note": "Public development candidate; physical-device interoperability and independent security certification remain pending."
     },
     {
       "name": "Drama-Plus-Public",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "An Android entertainment and video viewing app.",
+      "summary": "Movie and series discovery with a native Android viewer.",
       "source": "https://github.com/xjitroy/Drama-Plus-Public",
       "assets": [
         {
@@ -56,14 +126,43 @@
       ],
       "featured": false,
       "title": "Drama Plus",
-      "logo_url": "logos/drama-plus.svg"
+      "logo_url": "logos/drama-plus.svg",
+      "status": "Public viewer release",
+      "highlights": [
+        "Movie & series library",
+        "Continue watching",
+        "Recommendations"
+      ],
+      "features": [
+        [
+          "Movie and series catalogue",
+          "Browse available title metadata and saved posters."
+        ],
+        [
+          "Continue watching",
+          "Resume viewing with saved native playback progress."
+        ],
+        [
+          "Recommendations",
+          "Background recommendation computation and lazy home shelves."
+        ],
+        [
+          "Catalogue cache",
+          "Saved metadata restored across launches before refresh."
+        ],
+        [
+          "Title matching",
+          "Checks for conflicting title IDs and incorrect redirects."
+        ]
+      ],
+      "note": "Features are based on the public Viewer release notes. Third-party footage rights and real-device frame times were not independently verified."
     },
     {
       "name": "metadata-remover-replace-iPhone-metal-data",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "A utility for managing media file metadata.",
+      "summary": "Offline photo, video and audio metadata editor.",
       "source": "https://github.com/xjitroy/metadata-remover-replace-iPhone-metal-data",
       "assets": [
         {
@@ -77,38 +176,141 @@
       ],
       "featured": false,
       "title": "Metadata Remover",
-      "logo_url": "logos/metadata-remover.svg"
+      "logo_url": "logos/metadata-remover.svg",
+      "status": "Public preview",
+      "highlights": [
+        "Offline processing",
+        "Metadata cleaning",
+        "Original media quality"
+      ],
+      "features": [
+        [
+          "Photo, video and audio metadata",
+          "Clean supported EXIF, QuickTime, ID3 and other metadata."
+        ],
+        [
+          "Offline processing",
+          "Uses user-selected files without requiring internet access for cleaning."
+        ],
+        [
+          "Original media quality",
+          "Supported paths retain encoded media samples without re-encoding."
+        ],
+        [
+          "Metadata templates",
+          "Optional iPhone model templates for educational use; not proof of capture hardware."
+        ],
+        [
+          "Multi-file selection",
+          "Select media or files and save cleaned copies, leaving originals untouched."
+        ]
+      ],
+      "note": "Does not detect or guarantee removal of embedded SynthID. Published build is a preview."
     },
     {
       "name": "OpenPhoneUse",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "A mobile device utility project.",
+      "summary": "Open-source AI agent for operating Android apps.",
       "source": "https://github.com/xjitroy/OpenPhoneUse",
       "assets": [],
       "featured": false,
       "title": "OpenPhoneUse",
-      "logo_url": "https://raw.githubusercontent.com/xjitroy/OpenPhoneUse/main/docs/media/brand/icon-512.png"
+      "logo_url": "https://raw.githubusercontent.com/xjitroy/OpenPhoneUse/main/docs/media/brand/icon-512.png",
+      "status": "Open-source project",
+      "highlights": [
+        "AI phone control",
+        "No root required",
+        "User confirmations"
+      ],
+      "features": [
+        [
+          "On-device interface",
+          "Operates Android apps via screen reading and accessibility actions."
+        ],
+        [
+          "Natural language tasks",
+          "Ask the agent to tap, type, scroll and navigate between apps."
+        ],
+        [
+          "Model flexibility",
+          "Supports compatible model providers and user-supplied credentials."
+        ],
+        [
+          "Routine automation",
+          "Supports configured routines, alarms and reminders."
+        ],
+        [
+          "Sensitive action confirmation",
+          "Asks for confirmation before payments and security-sensitive actions."
+        ]
+      ],
+      "note": "Upstream open-source project by joungminsung; this repository is a copy or derivative, not a claim of original authorship. No APK published in this account."
     },
     {
       "name": "TG-Photos-Private-Unlimited-Encrypted-Storage",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "An Android project for Telegram-backed photo and file backup.",
+      "summary": "Private Telegram-backed photo, video and file backup.",
       "source": "https://github.com/xjitroy/TG-Photos-Private-Unlimited-Encrypted-Storage",
       "assets": [],
       "featured": false,
       "title": "TG Photos",
-      "logo_url": "logos/tg-photos.svg"
+      "logo_url": "logos/tg-photos.svg",
+      "status": "In development",
+      "highlights": [
+        "Encrypted backup",
+        "Automatic backup",
+        "Private Vault"
+      ],
+      "features": [
+        [
+          "Telegram-backed cloud backup",
+          "Private backup of photos, videos, documents and other files using Telegram."
+        ],
+        [
+          "End-to-end encryption",
+          "Client-side authenticated encryption of files and metadata is a design goal; the live engine is not integrated."
+        ],
+        [
+          "Automatic backup",
+          "Folder selection, background scheduling, Wi-Fi and charging preferences, and resumable transfers."
+        ],
+        [
+          "Google Photos-style gallery",
+          "Photo timeline, albums, favorites, swipe navigation and cloud browsing."
+        ],
+        [
+          "Private Vault",
+          "Separate vault authentication, biometric protection and automatic locking; locked UI preview exists."
+        ],
+        [
+          "Original quality",
+          "Preserve original file bytes, with authenticated restore verification."
+        ],
+        [
+          "File manager",
+          "Search, sorting, folders, multi-select and planned document previews."
+        ],
+        [
+          "Encrypted media playback",
+          "Planned protected streaming, caching and media viewing."
+        ],
+        [
+          "Recovery and privacy",
+          "Planned password recovery, encrypted thumbnails and cross-device restore. Telegram can still observe account and traffic metadata."
+        ]
+      ],
+      "note": "Features describe the project roadmap and source previews. Live Telegram login, automatic backup, production encryption and device validation are pending."
     },
     {
       "name": "TXT-PAD",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "A lightweight text editor for Android.",
+      "summary": "Offline text editor with an encrypted document vault.",
       "source": "https://github.com/xjitroy/TXT-PAD",
       "assets": [
         {
@@ -120,7 +322,47 @@
       ],
       "featured": false,
       "title": "TXT Pad",
-      "logo_url": "https://raw.githubusercontent.com/xjitroy/TXT-PAD/main/store/graphics/icon-512.png"
+      "logo_url": "https://raw.githubusercontent.com/xjitroy/TXT-PAD/main/store/graphics/icon-512.png",
+      "status": "Public release",
+      "highlights": [
+        "Offline editor",
+        "Private Vault",
+        "Auto-save"
+      ],
+      "features": [
+        [
+          "Offline text editing",
+          "No internet permission, ads, analytics or account requirement."
+        ],
+        [
+          "Auto-save and undo",
+          "Automatic saving after a pause, undo/redo and unsaved-change safeguards."
+        ],
+        [
+          "Private document vault",
+          "Password-protected STXT files and private storage."
+        ],
+        [
+          "Biometric app lock",
+          "Optional fingerprint or supported device-credential protection."
+        ],
+        [
+          "Encrypted backup and restore",
+          "Password-encrypted backup export through the Android file picker."
+        ],
+        [
+          "Flexible file formats",
+          "Save text with custom extensions; DOCX export supports paragraph text."
+        ],
+        [
+          "File management",
+          "Rename, move, trash and restore documents."
+        ],
+        [
+          "Material You glass interface",
+          "Animated translucent panels, dynamic accents and accessible motion settings."
+        ]
+      ]
     }
   ]
 }
