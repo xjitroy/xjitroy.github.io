@@ -17,7 +17,8 @@
         }
       ],
       "featured": false,
-      "title": "Amar Security"
+      "title": "Amar Security",
+      "logo_url": "logos/amar-security.svg"
     },
     {
       "name": "berry-life-models",
@@ -120,7 +121,16 @@
       "logo": true,
       "summary": "A utility for managing media file metadata.",
       "source": "https://github.com/xjitroy/metadata-remover-replace-iPhone-metal-data",
-      "assets": [],
+      "assets": [
+        {
+          "name": "MetadataRemover-2.0.1-preview.apk",
+          "url": "https://github.com/xjitroy/metadata-remover-replace-iPhone-metal-data/raw/refs/tags/v2.0.1/downloads/MetadataRemover-2.0.1-preview.apk",
+          "size": 33236,
+          "version": "v2.0.1",
+          "test": true,
+          "tagged": true
+        }
+      ],
       "featured": false,
       "title": "Metadata Remover"
     },
@@ -145,7 +155,8 @@
       "source": "https://github.com/xjitroy/TG-Photos-Private-Unlimited-Encrypted-Storage",
       "assets": [],
       "featured": false,
-      "title": "TG Photos"
+      "title": "TG Photos",
+      "logo_url": "logos/tg-photos.svg"
     },
     {
       "name": "TXT-PAD",
