@@ -5,47 +5,61 @@
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "",
+      "summary": "Android security and device management tools.",
       "source": "https://github.com/xjitroy/Amar-Security-JR-Security",
-      "assets": [],
-      "featured": false
+      "assets": [
+        {
+          "name": "Amar-Security-0.1.0-Device-Test.apk",
+          "version": "v0.1.0-device-test-20261207",
+          "size": 21592850,
+          "url": "https://github.com/xjitroy/Amar-Security-JR-Security/releases/download/v0.1.0-device-test-20261207/Amar-Security-0.1.0-Device-Test.apk",
+          "test": true
+        }
+      ],
+      "featured": false,
+      "title": "Amar Security"
     },
     {
       "name": "berry-life-models",
       "visibility": "Public",
       "category": "Games",
       "logo": true,
-      "summary": "",
+      "summary": "Model resources for the Berry Life match-three game.",
       "source": "https://github.com/xjitroy/berry-life-models",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "Berry Life Models",
+      "resource": true
     },
     {
       "name": "berry-life-story-audio",
       "visibility": "Public",
       "category": "Games",
       "logo": true,
-      "summary": "",
+      "summary": "Story and voice assets for the Berry Life game.",
       "source": "https://github.com/xjitroy/berry-life-story-audio",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "Berry Life Story Audio",
+      "resource": true
     },
     {
       "name": "cosmetics-video-compressed",
       "visibility": "Public",
       "category": "Media",
       "logo": true,
-      "summary": "",
+      "summary": "Compressed video resources for digital experiences.",
       "source": "https://github.com/xjitroy/cosmetics-video-compressed",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "Cosmetics Video"
     },
     {
       "name": "Cute-Chat-E2EE-P2P-Encrypted",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "",
+      "summary": "A messaging app designed for end-to-end encrypted conversations.",
       "source": "https://github.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted",
       "assets": [
         {
@@ -55,14 +69,16 @@
           "version": "cute-chat-0.4.17"
         }
       ],
-      "featured": false
+      "featured": false,
+      "title": "Cute Chat",
+      "logo_url": "https://raw.githubusercontent.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted/main/native-android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png"
     },
     {
       "name": "Drama-Plus-Public",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "",
+      "summary": "An Android entertainment and video viewing app.",
       "source": "https://github.com/xjitroy/Drama-Plus-Public",
       "assets": [
         {
@@ -72,64 +88,71 @@
           "version": "v0.6.20"
         }
       ],
-      "featured": false
+      "featured": false,
+      "title": "Drama Plus"
     },
     {
       "name": "html-media-assets",
       "visibility": "Public",
       "category": "Media",
       "logo": true,
-      "summary": "",
+      "summary": "Media resources for web projects.",
       "source": "https://github.com/xjitroy/html-media-assets",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "HTML Media Assets"
     },
     {
       "name": "image-assets-public",
       "visibility": "Public",
       "category": "Media",
       "logo": true,
-      "summary": "",
+      "summary": "Public image resources for digital projects.",
       "source": "https://github.com/xjitroy/image-assets-public",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "Image Assets"
     },
     {
       "name": "metadata-remover-replace-iPhone-metal-data",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "",
+      "summary": "A utility for managing media file metadata.",
       "source": "https://github.com/xjitroy/metadata-remover-replace-iPhone-metal-data",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "Metadata Remover"
     },
     {
       "name": "OpenPhoneUse",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "",
+      "summary": "A mobile device utility project.",
       "source": "https://github.com/xjitroy/OpenPhoneUse",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "OpenPhoneUse",
+      "logo_url": "https://raw.githubusercontent.com/xjitroy/OpenPhoneUse/main/docs/media/brand/icon-512.png"
     },
     {
       "name": "TG-Photos-Private-Unlimited-Encrypted-Storage",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "",
+      "summary": "An Android project for Telegram-backed photo and file backup.",
       "source": "https://github.com/xjitroy/TG-Photos-Private-Unlimited-Encrypted-Storage",
       "assets": [],
-      "featured": false
+      "featured": false,
+      "title": "TG Photos"
     },
     {
       "name": "TXT-PAD",
       "visibility": "Public",
       "category": "Apps",
       "logo": true,
-      "summary": "",
+      "summary": "A lightweight text editor for Android.",
       "source": "https://github.com/xjitroy/TXT-PAD",
       "assets": [
         {
@@ -139,7 +162,9 @@
           "version": "v1.1.0"
         }
       ],
-      "featured": false
+      "featured": false,
+      "title": "TXT Pad",
+      "logo_url": "https://raw.githubusercontent.com/xjitroy/TXT-PAD/main/store/graphics/icon-512.png"
     }
   ]
 }
