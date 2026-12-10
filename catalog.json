@@ -7,19 +7,11 @@
       "logo": true,
       "summary": "Android app control, security and device diagnostics.",
       "source": "https://github.com/xjitroy/Amar-Security-JR-Security",
-      "assets": [
-        {
-          "name": "Amar-Security-0.1.0-Device-Test.apk",
-          "version": "v0.1.0-device-test-20261207",
-          "size": 21592850,
-          "url": "https://github.com/xjitroy/Amar-Security-JR-Security/releases/download/v0.1.0-device-test-20261207/Amar-Security-0.1.0-Device-Test.apk",
-          "test": true
-        }
-      ],
+      "assets": [],
       "featured": false,
       "title": "Amar Security",
       "logo_url": "logos/amar-security.svg",
-      "status": "Device-test build",
+      "status": "Final installer not available",
       "highlights": [
         "App inventory",
         "Background control",
@@ -51,7 +43,10 @@
           "Check device permissions and supported management services."
         ]
       ],
-      "note": "Development scope, not a fully certified security product. Device validation and advanced controls remain incomplete."
+      "note": "Development scope, not a fully certified security product. Device validation and advanced controls remain incomplete.",
+      "platforms": [
+        "Android"
+      ]
     },
     {
       "name": "Cute-Chat-E2EE-P2P-Encrypted",
@@ -65,7 +60,8 @@
           "name": "Cute-Chat-0.4.17-normal.apk",
           "url": "https://github.com/xjitroy/Cute-Chat-E2EE-P2P-Encrypted/releases/download/cute-chat-0.4.17/Cute-Chat-0.4.17-normal.apk",
           "size": 79652368,
-          "version": "cute-chat-0.4.17"
+          "version": "cute-chat-0.4.17",
+          "platform": "Android"
         }
       ],
       "featured": false,
@@ -107,7 +103,10 @@
           "Connection, authentication and notification metadata can be processed by services. Exported downloads are readable outside the vault."
         ]
       ],
-      "note": "Public development candidate; physical-device interoperability and independent security certification remain pending."
+      "note": "Public development candidate; physical-device interoperability and independent security certification remain pending.",
+      "platforms": [
+        "Android"
+      ]
     },
     {
       "name": "Drama-Plus-Public",
@@ -121,7 +120,8 @@
           "name": "DRAMA-plus-v0.6.20.apk",
           "url": "https://github.com/xjitroy/Drama-Plus-Public/releases/download/v0.6.20/DRAMA-plus-v0.6.20.apk",
           "size": 40758821,
-          "version": "v0.6.20"
+          "version": "v0.6.20",
+          "platform": "Android"
         }
       ],
       "featured": false,
@@ -155,7 +155,10 @@
           "Checks for conflicting title IDs and incorrect redirects."
         ]
       ],
-      "note": "Features are based on the public Viewer release notes. Third-party footage rights and real-device frame times were not independently verified."
+      "note": "Features are based on the public Viewer release notes. Third-party footage rights and real-device frame times were not independently verified.",
+      "platforms": [
+        "Android"
+      ]
     },
     {
       "name": "metadata-remover-replace-iPhone-metal-data",
@@ -164,20 +167,11 @@
       "logo": true,
       "summary": "Offline photo, video and audio metadata editor.",
       "source": "https://github.com/xjitroy/metadata-remover-replace-iPhone-metal-data",
-      "assets": [
-        {
-          "name": "MetadataRemover-2.0.1-preview.apk",
-          "url": "https://github.com/xjitroy/metadata-remover-replace-iPhone-metal-data/raw/refs/tags/v2.0.1/downloads/MetadataRemover-2.0.1-preview.apk",
-          "size": 33236,
-          "version": "v2.0.1",
-          "test": true,
-          "tagged": true
-        }
-      ],
+      "assets": [],
       "featured": false,
       "title": "Metadata Remover",
       "logo_url": "logos/metadata-remover.svg",
-      "status": "Public preview",
+      "status": "Final installer not available",
       "highlights": [
         "Offline processing",
         "Metadata cleaning",
@@ -205,7 +199,10 @@
           "Select media or files and save cleaned copies, leaving originals untouched."
         ]
       ],
-      "note": "Does not detect or guarantee removal of embedded SynthID. Published build is a preview."
+      "note": "Does not detect or guarantee removal of embedded SynthID. Published build is a preview.",
+      "platforms": [
+        "Android"
+      ]
     },
     {
       "name": "OpenPhoneUse",
@@ -218,7 +215,7 @@
       "featured": false,
       "title": "OpenPhoneUse",
       "logo_url": "https://raw.githubusercontent.com/xjitroy/OpenPhoneUse/main/docs/media/brand/icon-512.png",
-      "status": "Open-source project",
+      "status": "Final installer not available",
       "highlights": [
         "AI phone control",
         "No root required",
@@ -246,7 +243,8 @@
           "Asks for confirmation before payments and security-sensitive actions."
         ]
       ],
-      "note": "Upstream open-source project by joungminsung; this repository is a copy or derivative, not a claim of original authorship. No APK published in this account."
+      "note": "Upstream open-source project by joungminsung; this repository is a copy or derivative, not a claim of original authorship. No APK published in this account.",
+      "platforms": []
     },
     {
       "name": "TG-Photos-Private-Unlimited-Encrypted-Storage",
@@ -259,7 +257,7 @@
       "featured": false,
       "title": "TG Photos",
       "logo_url": "logos/tg-photos.svg",
-      "status": "In development",
+      "status": "Final installer not available",
       "highlights": [
         "Encrypted backup",
         "Automatic backup",
@@ -303,7 +301,10 @@
           "Planned password recovery, encrypted thumbnails and cross-device restore. Telegram can still observe account and traffic metadata."
         ]
       ],
-      "note": "Features describe the project roadmap and source previews. Live Telegram login, automatic backup, production encryption and device validation are pending."
+      "note": "Features describe the project roadmap and source previews. Live Telegram login, automatic backup, production encryption and device validation are pending.",
+      "platforms": [
+        "Android"
+      ]
     },
     {
       "name": "TXT-PAD",
@@ -317,7 +318,8 @@
           "name": "TXT.apk",
           "url": "https://github.com/xjitroy/TXT-PAD/releases/download/v1.1.0/TXT.apk",
           "size": 1962552,
-          "version": "v1.1.0"
+          "version": "v1.1.0",
+          "platform": "Android"
         }
       ],
       "featured": false,
@@ -362,6 +364,9 @@
           "Material You glass interface",
           "Animated translucent panels, dynamic accents and accessible motion settings."
         ]
+      ],
+      "platforms": [
+        "Android"
       ]
     }
   ]
